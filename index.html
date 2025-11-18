@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AVATAR </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>A V A T A R</h1>
+    <p class="subtitle"> WAY TO GRAPHICS </p>
+  </header>
+
+  <main>
+    <section id="canvas-wrap">
+      <canvas id="avatar-canvas"></canvas>
+
+      <div id="quick-controls">
+        <button id="zoom-in" title="Zoom in">＋</button>
+        <button id="zoom-out" title="Zoom out">－</button>
+        <button id="reset-view" title="Reset view">Reset</button>
+      </div>
+    </section>
+
+    <aside id="panel">
+      <h2>Customize Avatar</h2>
+
+      <div class="panel-section">
+        <h3>Skin</h3>
+        <div class="swatches">
+          <button class="swatch skin" data-color="#ffe0bd" style="background:#ffe0bd"></button>
+          <button class="swatch skin" data-color="#ffd1a4" style="background:#ffd1a4"></button>
+          <button class="swatch skin" data-color="#e0ac69" style="background:#e0ac69"></button>
+          <button class="swatch skin" data-color="#c68642" style="background:#c68642"></button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Shirt</h3>
+        <div class="swatches">
+          <button class="swatch clothes" data-color="#2196f3" style="background:#2196f3"></button>
+          <button class="swatch clothes" data-color="#10b981" style="background:#10b981"></button>
+          <button class="swatch clothes" data-color="#ef4444" style="background:#ef4444"></button>
+          <button class="swatch clothes" data-color="#7c3aed" style="background:#7c3aed"></button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Pants</h3>
+        <div class="swatches">
+          <button class="swatch pants" data-color="#111827" style="background:#111827"></button>
+          <button class="swatch pants" data-color="#4b5563" style="background:#4b5563"></button>
+          <button class="swatch pants" data-color="#6b7280" style="background:#6b7280"></button>
+          <button class="swatch pants" data-color="#374151" style="background:#374151"></button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Hair Style</h3>
+        <div class="row">
+          <button class="hair-btn" data-style="short">Short</button>
+          <button class="hair-btn" data-style="long">Long</button>
+          <button class="hair-btn" data-style="bun">Bun</button>
+        </div>
+        <div class="swatches" style="margin-top:8px">
+          <button class="swatch hair-color" data-color="#2f2f2f" style="background:#2f2f2f"></button>
+          <button class="swatch hair-color" data-color="#6b4c3b" style="background:#6b4c3b"></button>
+          <button class="swatch hair-color" data-color="#d9a066" style="background:#d9a066"></button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Expression</h3>
+        <div class="row">
+          <button class="expr" data-expr="neutral">Neutral</button>
+          <button class="expr" data-expr="happy">Smile</button>
+          <button class="expr" data-expr="sad">Sad</button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <h3>Export</h3>
+        <div class="row">
+          <button id="export-png">Export PNG</button>
+          <button id="export-gltf">Export .gltf</button>
+          <button id="export-glb">Export .glb</button>
+        </div>
+        <p class="hint">GLB is binary and best for sharing. GLTF is JSON.</p>
+      </div>
+
+      <div class="panel-footer">
+        <button id="randomize">Randomize</button>
+        <button id="reset-all">Reset</button>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <small>AMMY SINGH -2025</small>
+  </footer>
+
+  <!-- Scripts: only one three.js, plus examples needed (OrbitControls & GLTFExporter) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://rawcdn.githack.com/mrdoob/three.js/r128/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://rawcdn.githack.com/mrdoob/three.js/r128/examples/js/exporters/GLTFExporter.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
